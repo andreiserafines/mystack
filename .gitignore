@@ -1,0 +1,25 @@
+# ===================================
+# Root ignores
+# ===================================
+
+# Dependency folders
+# node_modules
+# client/node_modules
+# server/node_modules
+
+# Build outputs
+# dist
+# build
+# client/build
+# server/dist
+
+# Logs and environment files
+# *.log
+# .env
+# .env.*        # e.g., .env.development, .env.local
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode
+.idea

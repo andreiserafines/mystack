@@ -1,0 +1,61 @@
+# ===================================
+# Root ignores
+# ===================================
+
+# Dependency folders
+node_modules
+client/node_modules
+server/node_modules
+
+# Build outputs
+dist
+build
+client/build
+server/dist
+
+# Logs and environment files
+*.log
+.env
+.env.*        # e.g., .env.development, .env.local
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+
+# ===================================
+# React frontend (client)
+# ===================================
+
+# Compiled assets
+client/public/
+client/.next/
+client/out/
+
+# Testing and coverage
+client/coverage/
+
+# Lock files
+client/yarn.lock
+client/package-lock.json
+
+# ===================================
+# Express backend (server)
+# ===================================
+
+# Logs and coverage
+server/logs/
+server/coverage/
+
+# Database dumps or backups
+*.sql
+*.sqlite
+
+# ===================================
+# Miscellaneous
+# ===================================
+
+# Ignore minified or generated files
+*.min.js
+*.min.css
