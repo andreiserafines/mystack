@@ -32,21 +32,19 @@ It ships with a **React + Vite** client and an **Express + Node.js** REST API th
 | React 18          | UI library                         |
 | React Router 6    | Client-side routing                |
 | Axios             | HTTP client for API calls          |
-| Tailwind CSS 3    | Utility-first styling              |
+| Tailwind CSS      | Utility-first styling              |
 | ESLint + Prettier | Linting & formatting               |
-| TypeScript 5      | Type-safe React code               |
 
 ### Server (`/server`)
 
 | Tool / Package    | Purpose                         |
 | ----------------- | ------------------------------- |
 | Node.js 20 LTS    | Runtime                         |
-| Express 4         | REST API framework              |
+| Express           | REST API framework              |
 | cors              | Cross-origin resource sharing   |
 | dotenv            | Environment variable management |
 | nodemon           | Dev-time auto-reload            |
 | ESLint + Prettier | Linting & formatting            |
-| TypeScript 5      | Type-safe backend code          |
 
 ---
 
